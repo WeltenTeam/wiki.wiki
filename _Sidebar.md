@@ -1,7 +1,7 @@
 [Главная](https://github.com/WeltenTeam/wiki/wiki)
 
 **Механики сервера Welten:**
- - [🍷Алкогольная продукция](https://github.com/WeltenTeam/wiki/wiki/Алкогольная-продукция)
- - [👔Материалы для узоров брони](https://github.com/WeltenTeam/wiki/wiki/Материалы-для-узоров-брони)
- - [👩‍🍳Система готовки еды](https://github.com/WeltenTeam/wiki/wiki/Система-готовки)
- - [✨Музыкальные пластинки со своей музыкой](https://github.com/WeltenTeam/wiki/wiki/Музыкальные-пластинки-со-своей-музыкой)
+- 🍷 [Алкогольная продукция](https://github.com/WeltenTeam/wiki/wiki/Алкогольная-продукция)
+- 👔 [Материалы для узоров брони](https://github.com/WeltenTeam/wiki/wiki/Материалы-для-узоров-брони)
+- 👩‍🍳 [Система готовки еды](https://github.com/WeltenTeam/wiki/wiki/Система-готовки)
+- ✨ [Музыкальные пластинки со своей музыкой](https://github.com/WeltenTeam/wiki/wiki/Музыкальные-пластинки-со-своей-музыкой)
