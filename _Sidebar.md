@@ -5,6 +5,6 @@
 - 🧿[Артефакты и предметы](https://github.com/WeltenTeam/wiki/wiki/Артефакты-и-предметы)
 - 🏐[Инструменты и игрушки](https://github.com/WeltenTeam/wiki/wiki/Кастомные-инструменты-и-игрушки)
 - 👔 [Материалы для узоров брони](https://github.com/WeltenTeam/wiki/wiki/Материалы-для-узоров-брони)
-- 👩‍🍳 [Система готовки еды](https://github.com/WeltenTeam/wiki/wiki/Система-готовки)
+- 👩‍🍳 [Система готовки еды](https://github.com/WeltenTeam/wiki/wiki/Система-готовки-%7C-Кастомная-еда)
 - ✨ [Музыкальные пластинки со своей музыкой](https://github.com/WeltenTeam/wiki/wiki/Музыкальные-пластинки-со-своей-музыкой)
 - 🎪 [Прочие интересные механики](https://github.com/WeltenTeam/wiki/wiki/Маленькие-интересные-механики)
