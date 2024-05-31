@@ -1,2 +1,3 @@
 Механики сервера Welten:
  - [Алкогольная продукция](https://github.com/WeltenTeam/wiki/wiki/Алкогольная-продукция)
+[Материалы для узоров брони](https://github.com/WeltenTeam/wiki/wiki/Материалы для узоров брони)
